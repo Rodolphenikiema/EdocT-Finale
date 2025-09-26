@@ -1,0 +1,163 @@
+        body {
+             background: linear-gradient(120deg, #7c8ecf9c, #9f98d488),url(/assets/image1.jpg);
+            background-size: cover;
+        }
+        .navbar {
+            background: transparent;
+        }
+         .nav-pills .nav-link.active {
+            background: #fff;
+            color: #3376c6;
+            font-weight: bold;
+        }
+     .navbar-collapse{
+            background: white;
+      border-radius: 50px;
+      padding: 8px 20px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.3);
+      transition: all 0.3s ease-in-out;
+      max-width:390px ;
+        }
+    .logo-text {
+      font-size: 34px;
+      color: #ffffff;
+      font-weight: 600;
+    }
+        .dashboard-container {
+            background: rgba(255,255,255,0.95);
+            border-radius: 30px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            max-width: 950px;
+            margin: 40px auto;
+            display: flex;
+            min-height: 500px;
+            overflow: hidden;
+        }
+        .sidebar {
+            background: #4a6fdc;
+            color: #fff;
+            width: 220px;
+            padding: 30px 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .profile-pic {
+            background: #fff;
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+            color: #4a6fdc;
+        }
+        .profile-info {
+            text-align: center;
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+        }
+        .sidebar .nav-link {
+            color: #fff;
+            border-radius: 10px;
+            margin-bottom: 8px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sidebar .nav-link.active, .sidebar .nav-link:hover {
+            background: #fff;
+            color: #4a6fdc;
+        }
+        .main-content {
+            flex: 1;
+            padding: 35px 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .payment-title {
+            font-size: 2rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 10px;
+            margin-top: 10px;
+        }
+        .payment-box {
+            background: #d9d9d9;
+            border-radius: 12px;
+            padding: 32px 24px 24px 24px;
+            margin-top: 24px;
+            width: 100%;
+            max-width: 600px;
+            box-sizing: border-box;
+        }
+        .payment-label {
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+            color: #222;
+        }
+        .form-select, .form-control {
+            border-radius: 16px;
+            font-size: 1.1rem;
+            padding: 10px 16px;
+            margin-bottom: 18px;
+            border: none;
+            background: #f7f7f7;
+        }
+        .form-select:focus, .form-control:focus {
+            box-shadow: 0 0 0 2px #b6c7e3;
+        }
+        .form-select, .form-control::placeholder {
+            color: #b0c4de;
+            font-style: italic;
+        }
+        .row-fields {
+            display: flex;
+            gap: 18px;
+            margin-bottom: 18px;
+        }
+        .row-fields .form-group {
+            flex: 1;
+        }
+        .btn-send {
+            background: #5a7ecb;
+            color: #fff;
+            border-radius: 16px;
+            font-weight: 500;
+            font-size: 1.2rem;
+            padding: 10px 0;
+            width: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 0 auto;
+            margin-top: 10px;
+            border: none;
+        }
+        @media (max-width: 900px) {
+            .dashboard-container {
+                flex-direction: column;
+                max-width: 98vw;
+            }
+            .sidebar {
+                display: none !important;
+            }
+            .main-content {
+                padding: 25px 5px;
+            }
+            .payment-box {
+                max-width: 98vw;
+            }
+        }
+        @media (max-width: 600px) {
+            .row-fields {
+                flex-direction: column;
+                gap: 0;
+            }
+        }

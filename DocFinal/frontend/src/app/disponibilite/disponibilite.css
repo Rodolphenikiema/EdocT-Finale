@@ -1,0 +1,216 @@
+        body {
+              background: linear-gradient(120deg, #7c8ecf9c, #9f98d488),url(/assets/image1.jpg);
+            background-size: cover;
+        }
+        .navbar {
+            background: transparent;
+        }
+        .nav-pills .nav-link.active {
+            background: #fff;
+            color: #3376c6;
+            font-weight: bold;
+        }
+     .navbar-collapse{
+            background: white;
+      border-radius: 50px;
+      padding: 8px 20px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.3);
+      transition: all 0.3s ease-in-out;
+      max-width:390px ;
+        }
+    .logo-text {
+      font-size: 34px;
+      color: #ffffff;
+      font-weight: 600;
+    }
+        .dashboard-container {
+            background: rgba(255,255,255,0.95);
+            border-radius: 30px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            max-width: 950px;
+            margin: 40px auto;
+            display: flex;
+            min-height: 500px;
+            overflow: hidden;
+        }
+        .sidebar {
+            background: #4a6fdc;
+            color: #fff;
+            width: 220px;
+            padding: 30px 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .profile-pic {
+            background: #fff;
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+            color: #4a6fdc;
+        }
+        .profile-info {
+            text-align: center;
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+        }
+        .sidebar .nav-link {
+            color: #fff;
+            border-radius: 10px;
+            margin-bottom: 8px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sidebar .nav-link.active, .sidebar .nav-link:hover {
+            background: #fff;
+            color: #4a6fdc;
+        }
+        .main-content {
+            flex: 1;
+            padding: 35px 40px;
+            display: flex;
+            flex-direction: column;
+        }
+        .top-btn {
+            float: right;
+            margin-bottom: 10px;
+            background: #3570c7;
+            color: #fff;
+            border-radius: 18px;
+            font-weight: 500;
+            padding: 8px 22px;
+            font-size: 1.1rem;
+            border: none;
+        }
+        .main-content h5 {
+            color: #3570c7;
+            font-size: 2rem;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+        .main-content .subtitle {
+            font-size: 1.1rem;
+            color: #222;
+            margin-bottom: 18px;
+        }
+        .main-content .subtitle strong {
+            color: #3570c7;
+        }
+        .status-box {
+            background: #f4f8ff;
+            border-radius: 12px;
+            padding: 15px 20px;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+        .status-dot {
+            width: 13px;
+            height: 13px;
+            background: #3be16d;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+            border: 2px solid #fff;
+            box-shadow: 0 0 0 2px #3be16d44;
+        }
+        .availability-box {
+            background: #e6f0ff;
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin-bottom: 18px;
+        }
+        .availability-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #222;
+            margin-bottom: 5px;
+        }
+        .availability-desc {
+            font-size: 1rem;
+            color: #222;
+            margin-bottom: 10px;
+        }
+        .btn-refresh {
+            background: #3570c7;
+            color: #fff;
+            border-radius: 10px;
+            font-weight: 500;
+            padding: 6px 18px;
+            font-size: 1rem;
+            border: none;
+            float: right;
+        }
+        .doctor-card {
+            background: #cfe2ff;
+            border-radius: 15px;
+            padding: 18px 20px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 10px;
+        }
+        .doctor-avatar {
+            background: #3570c7;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 2rem;
+        }
+        .doctor-info {
+            flex: 1;
+        }
+        .doctor-info .name {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        .doctor-info .profession {
+            font-size: 0.95rem;
+            color: #3570c7;
+        }
+        .agenda-btn {
+            background: #3570c7;
+            color: #fff;
+            border-radius: 12px;
+            font-weight: 500;
+            font-size: 1.1rem;
+            padding: 8px 22px;
+            border: none;
+            float: right;
+        }
+        .agenda-days {
+            font-size: 0.95rem;
+            color: #222;
+            margin-bottom: 3px;
+        }
+        @media (max-width: 900px) {
+            .dashboard-container {
+                flex-direction: column;
+                max-width: 98vw;
+            }
+            .sidebar {
+                display: none !important;
+            }
+            .main-content {
+                padding: 25px 10px;
+            }
+        }
+        @media (max-width: 700px) {
+            .main-content h5 {
+                font-size: 1.3rem;
+            }
+        }

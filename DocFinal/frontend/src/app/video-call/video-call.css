@@ -1,0 +1,191 @@
+        body {
+             background: linear-gradient(120deg, #7c8ecf9c, #9f98d488),url(/assets/image1.jpg);
+            background-size: cover;
+        }
+        .navbar {
+            background: transparent;
+        }
+         .nav-pills .nav-link.active {
+            background: #fff;
+            color: #3376c6;
+            font-weight: bold;
+        }
+     .navbar-collapse{
+            background: white;
+      border-radius: 50px;
+      padding: 8px 20px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.3);
+      transition: all 0.3s ease-in-out;
+      max-width:390px ;
+        }
+    .logo-text {
+      font-size: 34px;
+      color: #ffffff;
+      font-weight: 600;
+    }
+        .dashboard-container {
+            background: rgba(255,255,255,0.95);
+            border-radius: 30px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            max-width: 950px;
+            margin: 40px auto;
+            display: flex;
+            min-height: 600px;
+            overflow: hidden;
+        }
+        .sidebar {
+            background: #4a6fdc;
+            color: #fff;
+            width: 220px;
+            padding: 30px 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .profile-pic {
+            background: #fff;
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+            color: #4a6fdc;
+        }
+        .profile-info {
+            text-align: center;
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+        }
+        .sidebar .nav-link {
+            color: #fff;
+            border-radius: 10px;
+            margin-bottom: 8px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sidebar .nav-link.active, .sidebar .nav-link:hover {
+            background: #fff;
+            color: #4a6fdc;
+        }
+        .main-content {
+            flex: 1;
+            padding: 35px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .video-call-container {
+            background: #bdbdbd;
+            border-radius: 18px;
+            width: 100%;
+            max-width: 600px;
+            aspect-ratio: 16/9;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .video-header {
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: 600;
+            padding: 12px 20px 0 20px;
+            z-index: 2;
+        }
+        .video-main {
+            flex: 1;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 0 0 18px 18px;
+        }
+        .video-actions {
+            position: absolute;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 18px;
+            z-index: 3;
+        }
+        .video-actions .btn {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+        }
+        .btn-hangup {
+            background: #e74c3c;
+            color: #fff;
+        }
+        .btn-mic {
+            background: #fff;
+            color: #222;
+        }
+        .btn-video {
+            background: #27ae60;
+            color: #fff;
+        }
+        .video-mini {
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            width: 110px;
+            height: 80px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid #fff;
+            z-index: 2;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-mini img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        @media (max-width: 900px) {
+            .dashboard-container {
+                flex-direction: column;
+                max-width: 98vw;
+            }
+            .sidebar {
+                display: none !important;
+            }
+            .main-content {
+                padding: 20px 5px;
+            }
+            .video-call-container {
+                max-width: 98vw;
+            }
+        }
+        @media (max-width: 600px) {
+            .video-call-container {
+                aspect-ratio: 4/3;
+            }
+            .video-mini {
+                width: 70px;
+                height: 50px;
+                top: 8px;
+                right: 8px;
+            }
+        }
